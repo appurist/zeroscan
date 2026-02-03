@@ -1,0 +1,19 @@
+{
+  "name": "filescan",
+  "version": "0.1.0",
+  "description": "Recursively scan files and identify non-zero byte content",
+  "main": "index.js",
+  "bin": {
+    "filescan": "./index.js"
+  },
+  "scripts": {
+    "build": "bun build index.js --compile --outfile filescan.exe",
+    "dev": "bun run index.js"
+  },
+  "keywords": ["file", "scan", "zero", "bytes", "validation"],
+  "author": "",
+  "license": "MIT",
+  "engines": {
+    "bun": ">=1.0.0"
+  }
+}
